@@ -3205,17 +3205,21 @@
    "id": "Ci9DQUlRQUNvZENodHljRjlvT25reVNqTlFVRmRQZVZOcmEyaEtiVmxVYW1GWVJHYxAB",
    "autor": "Berenice Lucero",
    "estrellas": 5,
-   "texto": "",
-   "fecha": "2026-11-26T11:31:32.173Z",
-   "dia": "2026-11-26",
+   "texto": "Buen atención al cliente , nos atendió Pablo , muy buen vendedor",
+   "fecha": "2026-12-02T14:33:55.942Z",
+   "dia": "2026-12-02",
    "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25reVNqTlFVRmRQZVZOcmEyaEtiVmxVYW1GWVJHYxAB!2m1!1s0x0:0x898bd33ee042447!3m1!1s2@1:CAIQACodChtycF9oOnkySjNQUFdPeVNra2hKbVlUamFYRGc%7C%7C?hl=es-419",
    "respondida": false,
    "vista": "2026-11-26T22:14:41.533Z",
    "eliminada": false,
    "antigua": false,
-   "areas": [],
-   "colaboradores": [],
-   "clasificada": "sin texto"
+   "areas": [
+    "ventas"
+   ],
+   "colaboradores": [
+    "Pablo"
+   ],
+   "clasificada": "palabras"
   },
   "Ci9DQUlRQUNvZENodHljRjlvT25oWE1tTXRWVU53TUVVeVMxcDRVVlZ3VGw5MFRVRRAB": {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT25oWE1tTXRWVU53TUVVeVMxcDRVVlZ3VGw5MFRVRRAB",
@@ -3934,14 +3938,106 @@
    ],
    "colaboradores": [],
    "clasificada": "palabras"
+  },
+  "Ci9DQUlRQUNvZENodHljRjlvT2psVVptWXhRWGROVDBsMFlXODBlRzFJTURoRVpIYxAB": {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2psVVptWXhRWGROVDBsMFlXODBlRzFJTURoRVpIYxAB",
+   "autor": "Camila Rodriguez",
+   "estrellas": 5,
+   "texto": "",
+   "fecha": "2026-12-03T13:54:44.475Z",
+   "dia": "2026-12-03",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2psVVptWXhRWGROVDBsMFlXODBlRzFJTURoRVpIYxAB!2m1!1s0x0:0x898bd33ee042447!3m1!1s2@1:CAIQACodChtycF9oOjlUZmYxQXdNT0l0YW80eG1IMDhEZHc%7C%7C?hl=es-419",
+   "respondida": false,
+   "vista": "2026-12-03T15:47:59.803Z",
+   "eliminada": false,
+   "antigua": false,
+   "areas": [],
+   "colaboradores": [],
+   "clasificada": "sin texto"
+  },
+  "Ci9DQUlRQUNvZENodHljRjlvT2pWQlZEZFJZMjl5YURsNFgweGtaRkZVUlZscmJFRRAB": {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2pWQlZEZFJZMjl5YURsNFgweGtaRkZVUlZscmJFRRAB",
+   "autor": "veronica elero",
+   "estrellas": 4,
+   "texto": "Impecable ! Trayectoria !",
+   "fecha": "2026-12-03T00:53:09.269Z",
+   "dia": "2026-12-02",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pWQlZEZFJZMjl5YURsNFgweGtaRkZVUlZscmJFRRAB!2m1!1s0x0:0x898bd33ee042447!3m1!1s2@1:CAIQACodChtycF9oOjVBVDdRY29yaDl4X0xkZFFURVlrbEE%7C%7C?hl=es-419",
+   "respondida": false,
+   "vista": "2026-12-03T15:47:59.803Z",
+   "eliminada": false,
+   "antigua": false,
+   "areas": [],
+   "colaboradores": [],
+   "clasificada": "palabras"
+  },
+  "Ci9DQUlRQUNvZENodHljRjlvT25kd1NVWTJTVEF0VEdKdFNtUXdXVEpyYURkSmJHYxAB": {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT25kd1NVWTJTVEF0VEdKdFNtUXdXVEpyYURkSmJHYxAB",
+   "autor": "Brisa Viglianco",
+   "estrellas": 5,
+   "texto": "Muy buena la atención de Lucas, José y sole",
+   "fecha": "2026-12-02T22:05:24.859Z",
+   "dia": "2026-12-02",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25kd1NVWTJTVEF0VEdKdFNtUXdXVEpyYURkSmJHYxAB!2m1!1s0x0:0x898bd33ee042447!3m1!1s2@1:CAIQACodChtycF9oOndwSUY2STAtTGJtSmQwWTJraDdJbGc%7C%7C?hl=es-419",
+   "respondida": false,
+   "vista": "2026-12-03T15:47:59.803Z",
+   "eliminada": false,
+   "antigua": false,
+   "areas": [
+    "ventas"
+   ],
+   "colaboradores": [
+    "Jose",
+    "Lucas",
+    "Sole"
+   ],
+   "clasificada": "palabras"
+  },
+  "Ci9DQUlRQUNvZENodHljRjlvT25aSWFIQkRiVmR4VERoME1ETXhiRzFGYXpkRVRFRRAB": {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT25aSWFIQkRiVmR4VERoME1ETXhiRzFGYXpkRVRFRRAB",
+   "autor": "Florencia Sartoris",
+   "estrellas": 5,
+   "texto": "Excelente atención siempre!!! Los mejores!!!",
+   "fecha": "2026-12-02T21:49:42.142Z",
+   "dia": "2026-12-02",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25aSWFIQkRiVmR4VERoME1ETXhiRzFGYXpkRVRFRRAB!2m1!1s0x0:0x898bd33ee042447!3m1!1s2@1:CAIQACodChtycF9oOnZIaHBDbVdxTDh0MDMxbG1FazdETEE%7C%7C?hl=es-419",
+   "respondida": false,
+   "vista": "2026-12-03T15:47:59.803Z",
+   "eliminada": false,
+   "antigua": false,
+   "areas": [
+    "ventas"
+   ],
+   "colaboradores": [],
+   "clasificada": "palabras"
+  },
+  "Ci9DQUlRQUNvZENodHljRjlvT2pKeGRYZHJWamR4VWtvMmFGbEtkVVJPUmxJeFVVRRAB": {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2pKeGRYZHJWamR4VWtvMmFGbEtkVVJPUmxJeFVVRRAB",
+   "autor": "Obdilia Vega",
+   "estrellas": 5,
+   "texto": "Muy buena atención de Natalia y excelentes productos",
+   "fecha": "2026-12-02T14:31:48.134Z",
+   "dia": "2026-12-02",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pKeGRYZHJWamR4VWtvMmFGbEtkVVJPUmxJeFVVRRAB!2m1!1s0x0:0x898bd33ee042447!3m1!1s2@1:CAIQACodChtycF9oOjJxdXdrVjdxUko2aFlKdURORlIxUUE%7C%7C?hl=es-419",
+   "respondida": false,
+   "vista": "2026-12-03T15:47:59.803Z",
+   "eliminada": false,
+   "antigua": false,
+   "areas": [
+    "ventas"
+   ],
+   "colaboradores": [
+    "Natalia"
+   ],
+   "clasificada": "palabras"
   }
  },
  "ficha": {
   "puntaje": 4.8,
-  "cantidad": 391,
-  "al": "2026-12-02T11:43:47.690Z"
+  "cantidad": 396,
+  "al": "2026-12-03T15:47:59.803Z"
  },
- "ultima_ok": "2026-12-02T11:43:47.690Z",
+ "ultima_ok": "2026-12-03T15:47:59.803Z",
  "ultima_completa": "2026-12-02T11:43:47.690Z",
  "inicio": "2026-10-27"
 }
