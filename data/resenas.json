@@ -4376,14 +4376,32 @@
    "areas": [],
    "colaboradores": [],
    "clasificada": "sin texto"
+  },
+  "Ci9DQUlRQUNvZENodHljRjlvT2xkT1EwSmFlV0Z5TURGUmNsYzVlV0ZhZHpoTVYzYxAB": {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2xkT1EwSmFlV0Z5TURGUmNsYzVlV0ZhZHpoTVYzYxAB",
+   "autor": "maria florencia escudero",
+   "estrellas": 5,
+   "texto": "Recibi una atencion rapida y amable, me voy muy conforme.",
+   "fecha": "2026-12-07T12:48:52.558Z",
+   "dia": "2026-12-07",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xkT1EwSmFlV0Z5TURGUmNsYzVlV0ZhZHpoTVYzYxAB!2m1!1s0x0:0x898bd33ee042447!3m1!1s2@1:CAIQACodChtycF9oOldOQ0JaeWFyMDFRclc5eWFadzhMV3c%7C%7C?hl=es-419",
+   "respondida": false,
+   "vista": "2026-12-08T02:56:55.944Z",
+   "eliminada": false,
+   "antigua": false,
+   "areas": [
+    "ventas"
+   ],
+   "colaboradores": [],
+   "clasificada": "palabras"
   }
  },
  "ficha": {
   "puntaje": 4.8,
-  "cantidad": 413,
-  "al": "2026-12-06T21:11:49.976Z"
+  "cantidad": 414,
+  "al": "2026-12-08T02:56:55.943Z"
  },
- "ultima_ok": "2026-12-06T21:11:49.976Z",
+ "ultima_ok": "2026-12-08T02:56:55.944Z",
  "ultima_completa": "2026-12-02T11:43:47.690Z",
  "inicio": "2026-10-27"
 }
