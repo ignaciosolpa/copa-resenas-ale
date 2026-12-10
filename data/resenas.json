@@ -4394,14 +4394,53 @@
    ],
    "colaboradores": [],
    "clasificada": "palabras"
+  },
+  "Ci9DQUlRQUNvZENodHljRjlvT2xOa2JHaHhURkEzVGtoaU1WVnZUakZLZDA5TE4zYxAB": {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2xOa2JHaHhURkEzVGtoaU1WVnZUakZLZDA5TE4zYxAB",
+   "autor": "Cyntia Bidegain",
+   "estrellas": 5,
+   "texto": "Excelente atención de Pablo en la venta y de Lucas en la caja. Siempre responden las consulta por WhatsApp.",
+   "fecha": "2026-12-09T23:25:25.654Z",
+   "dia": "2026-12-09",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xOa2JHaHhURkEzVGtoaU1WVnZUakZLZDA5TE4zYxAB!2m1!1s0x0:0x898bd33ee042447!3m1!1s2@1:CAIQACodChtycF9oOlNkbGhxTFA3TkhiMVVvTjFKd09LN3c%7C%7C?hl=es-419",
+   "respondida": false,
+   "vista": "2026-12-10T04:02:29.715Z",
+   "eliminada": false,
+   "antigua": false,
+   "areas": [
+    "ventas"
+   ],
+   "colaboradores": [
+    "Pablo",
+    "Lucas"
+   ],
+   "clasificada": "palabras"
+  },
+  "Ci9DQUlRQUNvZENodHljRjlvT2xWcmFHRjFiREkzV0dSQ09YRmpNMlE0U2tkM2FVRRAB": {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2xWcmFHRjFiREkzV0dSQ09YRmpNMlE0U2tkM2FVRRAB",
+   "autor": "Veronica Verdugo",
+   "estrellas": 5,
+   "texto": "Muy buena atención y productos ..",
+   "fecha": "2026-12-09T20:02:17.270Z",
+   "dia": "2026-12-09",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xWcmFHRjFiREkzV0dSQ09YRmpNMlE0U2tkM2FVRRAB!2m1!1s0x0:0x898bd33ee042447!3m1!1s2@1:CAIQACodChtycF9oOlVraGF1bDI3WGRCOXFjM2Q4Skd3aUE%7C%7C?hl=es-419",
+   "respondida": false,
+   "vista": "2026-12-10T04:02:29.715Z",
+   "eliminada": false,
+   "antigua": false,
+   "areas": [
+    "ventas"
+   ],
+   "colaboradores": [],
+   "clasificada": "palabras"
   }
  },
  "ficha": {
   "puntaje": 4.8,
-  "cantidad": 414,
-  "al": "2026-12-09T04:10:06.498Z"
+  "cantidad": 416,
+  "al": "2026-12-10T04:02:29.715Z"
  },
- "ultima_ok": "2026-12-09T04:10:06.499Z",
+ "ultima_ok": "2026-12-10T04:02:29.715Z",
  "ultima_completa": "2026-12-09T04:10:06.499Z",
  "inicio": "2026-10-27"
 }
