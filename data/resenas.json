@@ -4563,14 +4563,74 @@
     "Sole"
    ],
    "clasificada": "palabras"
+  },
+  "Ci9DQUlRQUNvZENodHljRjlvT2xKRU9YQjNNME56YURkZlpVUk5hRkEzVFZoUmVFRRAB": {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2xKRU9YQjNNME56YURkZlpVUk5hRkEzVFZoUmVFRRAB",
+   "autor": "Cler Ortiz",
+   "estrellas": 5,
+   "texto": "Muy buena la atención, en gral , pero ayer me tocó Pablo, en electrodomésticos y fue muy paciente explicándonos…",
+   "fecha": "2026-12-12T22:39:24.407Z",
+   "dia": "2026-12-12",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xKRU9YQjNNME56YURkZlpVUk5hRkEzVFZoUmVFRRAB!2m1!1s0x0:0x898bd33ee042447!3m1!1s2@1:CAIQACodChtycF9oOlJEOXB3M0NzaDdfZURNaFA3TVhReEE%7C%7C?hl=es-419",
+   "respondida": false,
+   "vista": "2026-12-13T05:10:09.604Z",
+   "eliminada": false,
+   "antigua": false,
+   "areas": [
+    "ventas"
+   ],
+   "colaboradores": [
+    "Pablo"
+   ],
+   "clasificada": "palabras"
+  },
+  "Ci9DQUlRQUNvZENodHljRjlvT2pGdFkwMUxWeTFrZWpkUGJqaFBNVWN6TlRSMFNXYxAB": {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2pGdFkwMUxWeTFrZWpkUGJqaFBNVWN6TlRSMFNXYxAB",
+   "autor": "Maria Luz Brezzo",
+   "estrellas": 5,
+   "texto": "Atencion espectacular de Pablo",
+   "fecha": "2026-12-12T22:27:33.307Z",
+   "dia": "2026-12-12",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pGdFkwMUxWeTFrZWpkUGJqaFBNVWN6TlRSMFNXYxAB!2m1!1s0x0:0x898bd33ee042447!3m1!1s2@1:CAIQACodChtycF9oOjFtY01LVy1kejdPbjhPMUczNTR0SWc%7C%7C?hl=es-419",
+   "respondida": false,
+   "vista": "2026-12-13T05:10:09.604Z",
+   "eliminada": false,
+   "antigua": false,
+   "areas": [
+    "ventas"
+   ],
+   "colaboradores": [
+    "Pablo"
+   ],
+   "clasificada": "palabras"
+  },
+  "Ci9DQUlRQUNvZENodHljRjlvT25KRGVqUkJUbkF0Tm1sUGIzVjBVbFpuY3pkT1NYYxAB": {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT25KRGVqUkJUbkF0Tm1sUGIzVjBVbFpuY3pkT1NYYxAB",
+   "autor": "Samanta Mattar",
+   "estrellas": 5,
+   "texto": "Exelente atención gracias pablo por tu servicio",
+   "fecha": "2026-12-12T19:05:09.834Z",
+   "dia": "2026-12-12",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25KRGVqUkJUbkF0Tm1sUGIzVjBVbFpuY3pkT1NYYxAB!2m1!1s0x0:0x898bd33ee042447!3m1!1s2@1:CAIQACodChtycF9oOnJDejRBTnAtNmlPb3V0UlZnczdOSXc%7C%7C?hl=es-419",
+   "respondida": false,
+   "vista": "2026-12-13T05:10:09.604Z",
+   "eliminada": false,
+   "antigua": false,
+   "areas": [
+    "ventas"
+   ],
+   "colaboradores": [
+    "Pablo"
+   ],
+   "clasificada": "palabras"
   }
  },
  "ficha": {
   "puntaje": 4.8,
-  "cantidad": 423,
-  "al": "2026-12-12T06:30:00.021Z"
+  "cantidad": 426,
+  "al": "2026-12-13T05:10:09.603Z"
  },
- "ultima_ok": "2026-12-12T06:30:00.021Z",
+ "ultima_ok": "2026-12-13T05:10:09.604Z",
  "ultima_completa": "2026-12-09T04:10:06.499Z",
  "inicio": "2026-10-27"
 }
