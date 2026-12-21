@@ -5206,14 +5206,57 @@
     "Soledad"
    ],
    "clasificada": "palabras"
+  },
+  "Ci9DQUlRQUNvZENodHljRjlvT25BME5VRmhXV1o0TlU1TVpTMXBTRlJWZVhSTk9VRRAB": {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT25BME5VRmhXV1o0TlU1TVpTMXBTRlJWZVhSTk9VRRAB",
+   "autor": "Marta Andrada",
+   "estrellas": 5,
+   "texto": "Excelente atención de Pablo del sector hogar !!!hermosa bicicleta que eleji !!!",
+   "fecha": "2026-12-21T21:28:37.418Z",
+   "dia": "2026-12-21",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25BME5VRmhXV1o0TlU1TVpTMXBTRlJWZVhSTk9VRRAB!2m1!1s0x0:0x898bd33ee042447!3m1!1s2@1:CAIQACodChtycF9oOnA0NUFhWWZ4NU5MZS1pSFRVeXRNOUE%7C%7C?hl=es-419",
+   "respondida": false,
+   "vista": "2026-12-21T21:38:01.944Z",
+   "eliminada": false,
+   "antigua": false,
+   "areas": [
+    "ventas",
+    "deportes",
+    "electro"
+   ],
+   "colaboradores": [
+    "Pablo"
+   ],
+   "clasificada": "palabras"
+  },
+  "Ci9DQUlRQUNvZENodHljRjlvT25sbFNVUk9RVnBITTBGSmFEWnliVXBaV0doaVEyYxAB": {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT25sbFNVUk9RVnBITTBGSmFEWnliVXBaV0doaVEyYxAB",
+   "autor": "Alejandra Méndez",
+   "estrellas": 5,
+   "texto": "Me atendió Pablo, sector hogar, excelente atención, me recomendó , ofreció productos 👏🏼👏🏼👏🏼",
+   "fecha": "2026-12-21T14:59:01.722Z",
+   "dia": "2026-12-21",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25sbFNVUk9RVnBITTBGSmFEWnliVXBaV0doaVEyYxAB!2m1!1s0x0:0x898bd33ee042447!3m1!1s2@1:CAIQACodChtycF9oOnllSUROQVpHM0FJaDZybUpZWGhiQ2c%7C%7C?hl=es-419",
+   "respondida": false,
+   "vista": "2026-12-21T21:38:01.944Z",
+   "eliminada": false,
+   "antigua": false,
+   "areas": [
+    "ventas",
+    "electro"
+   ],
+   "colaboradores": [
+    "Pablo"
+   ],
+   "clasificada": "palabras"
   }
  },
  "ficha": {
   "puntaje": 4.8,
-  "cantidad": 456,
-  "al": "2026-12-20T17:40:44.688Z"
+  "cantidad": 459,
+  "al": "2026-12-21T21:38:01.944Z"
  },
- "ultima_ok": "2026-12-20T17:40:44.689Z",
+ "ultima_ok": "2026-12-21T21:38:01.944Z",
  "ultima_completa": "2026-12-16T06:31:36.658Z",
  "inicio": "2026-10-27"
 }
