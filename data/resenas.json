@@ -5926,14 +5926,35 @@
     "Sole"
    ],
    "clasificada": "palabras"
+  },
+  "Ci9DQUlRQUNvZENodHljRjlvT25WSFYyOTRSMU00VmtOaWVGaDJVWGw2VkVaQmNXYxAB": {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT25WSFYyOTRSMU00VmtOaWVGaDJVWGw2VkVaQmNXYxAB",
+   "autor": "Leonardo Corazza",
+   "estrellas": 5,
+   "texto": "Pablo del sector hogar me atendió muy bien",
+   "fecha": "2026-12-24T21:02:33.566Z",
+   "dia": "2026-12-24",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25WSFYyOTRSMU00VmtOaWVGaDJVWGw2VkVaQmNXYxAB!2m1!1s0x0:0x898bd33ee042447!3m1!1s2@1:CAIQACodChtycF9oOnVHV294R1M4VkNieFh2UXl6VEZBcWc%7C%7C?hl=es-419",
+   "respondida": false,
+   "vista": "2026-12-25T19:16:42.068Z",
+   "eliminada": false,
+   "antigua": false,
+   "areas": [
+    "ventas",
+    "electro"
+   ],
+   "colaboradores": [
+    "Pablo"
+   ],
+   "clasificada": "palabras"
   }
  },
  "ficha": {
   "puntaje": 4.8,
-  "cantidad": 491,
-  "al": "2026-12-24T19:29:06.858Z"
+  "cantidad": 492,
+  "al": "2026-12-25T19:16:42.068Z"
  },
- "ultima_ok": "2026-12-24T19:29:06.859Z",
+ "ultima_ok": "2026-12-25T19:16:42.068Z",
  "ultima_completa": "2026-12-23T19:36:14.141Z",
  "inicio": "2026-10-27"
 }
