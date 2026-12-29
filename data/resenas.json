@@ -6090,14 +6090,66 @@
     "Sole"
    ],
    "clasificada": "palabras"
+  },
+  "Ci9DQUlRQUNvZENodHljRjlvT2tOS1FqWnlhRFZNUTBWT2VVcEZORFJWYmtjd1ZtYxAB": {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2tOS1FqWnlhRFZNUTBWT2VVcEZORFJWYmtjd1ZtYxAB",
+   "autor": "Mario VICENCIO",
+   "estrellas": 5,
+   "texto": "",
+   "fecha": "2026-12-29T13:19:33.828Z",
+   "dia": "2026-12-29",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tOS1FqWnlhRFZNUTBWT2VVcEZORFJWYmtjd1ZtYxAB!2m1!1s0x0:0x898bd33ee042447!3m1!1s2@1:CAIQACodChtycF9oOkNKQjZyaDVMQ0VOeUpFNDRVbkcwVmc%7C%7C?hl=es-419",
+   "respondida": false,
+   "vista": "2026-12-29T20:43:04.357Z",
+   "eliminada": false,
+   "antigua": false,
+   "areas": [],
+   "colaboradores": [],
+   "clasificada": "sin texto"
+  },
+  "Ci9DQUlRQUNvZENodHljRjlvT25WTlNVNU5ORTA1U0UxSlZETkJTRzh6UW1vM1UzYxAB": {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT25WTlNVNU5ORTA1U0UxSlZETkJTRzh6UW1vM1UzYxAB",
+   "autor": "Anto Vicencio",
+   "estrellas": 5,
+   "texto": "",
+   "fecha": "2026-12-29T13:18:57.845Z",
+   "dia": "2026-12-29",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25WTlNVNU5ORTA1U0UxSlZETkJTRzh6UW1vM1UzYxAB!2m1!1s0x0:0x898bd33ee042447!3m1!1s2@1:CAIQACodChtycF9oOnVNSU5NNE05SE1JVDNBSG8zQmo3U3c%7C%7C?hl=es-419",
+   "respondida": false,
+   "vista": "2026-12-29T20:43:04.357Z",
+   "eliminada": false,
+   "antigua": false,
+   "areas": [],
+   "colaboradores": [],
+   "clasificada": "sin texto"
+  },
+  "Ci9DQUlRQUNvZENodHljRjlvT2psUmFFVmZOMkYxTFcweFRsQmtObEY2UVdKTk1HYxAB": {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2psUmFFVmZOMkYxTFcweFRsQmtObEY2UVdKTk1HYxAB",
+   "autor": "Melisa Santillan",
+   "estrellas": 5,
+   "texto": "Excelente atención de todos, pero quiero destacar a Sole! Una genia, muy amable y simpática!! Muy predispuesta siempre para atender con calidez y simpatía.. gracias Sole por tu atención!!",
+   "fecha": "2026-12-29T01:31:28.082Z",
+   "dia": "2026-12-28",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2psUmFFVmZOMkYxTFcweFRsQmtObEY2UVdKTk1HYxAB!2m1!1s0x0:0x898bd33ee042447!3m1!1s2@1:CAIQACodChtycF9oOjlRaEVfN2F1LW0xTlBkNlF6QWJNMGc%7C%7C?hl=es-419",
+   "respondida": false,
+   "vista": "2026-12-29T20:43:04.357Z",
+   "eliminada": false,
+   "antigua": false,
+   "areas": [
+    "ventas"
+   ],
+   "colaboradores": [
+    "Sole"
+   ],
+   "clasificada": "palabras"
   }
  },
  "ficha": {
   "puntaje": 4.8,
-  "cantidad": 499,
-  "al": "2026-12-28T23:19:21.681Z"
+  "cantidad": 502,
+  "al": "2026-12-29T20:43:04.357Z"
  },
- "ultima_ok": "2026-12-28T23:19:21.682Z",
+ "ultima_ok": "2026-12-29T20:43:04.357Z",
  "ultima_completa": "2026-12-23T19:36:14.141Z",
  "inicio": "2026-10-27"
 }
